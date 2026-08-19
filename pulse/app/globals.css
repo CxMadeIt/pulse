@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply bg-ink-950 text-white antialiased;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background:
+      radial-gradient(1200px 800px at 50% -10%, rgba(167, 121, 255, 0.18), transparent 60%),
+      radial-gradient(900px 600px at 80% 110%, rgba(92, 201, 255, 0.12), transparent 60%),
+      #070713;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .grain {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='2' /><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' /></svg>");
+  }
+  .text-glow {
+    text-shadow: 0 0 24px rgba(255, 255, 255, 0.18);
+  }
+}

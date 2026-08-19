@@ -1,0 +1,16 @@
+# Taste
+- Builds products with a viral-first mindset: shareable loops, daily FOMO mechanics, and TikTok/short-form video worthiness are explicit design goals. Confidence: 0.9
+- Prefers to do one thing really well rather than broad feature sets. Confidence: 0.85
+- Wants monetization baked in from day one (Stripe / RevenueCat ready on launch, not bolted on later). Confidence: 0.9
+- "Easy to understand, hard to master" is the target feel for games/interactive products. Confidence: 0.8
+- Prefers lean, free-first deployment (Cloudflare Pages / Vercel free tiers, edge CDN) over paid infra for new projects. Confidence: 0.85
+- Dark-mode-first as the default aesthetic. Confidence: 0.85
+- Motion everywhere — animation, haptics-feel, micro-interactions are non-negotiable polish. Confidence: 0.85
+- Strongly avoids "vibecoder slop" — wants premium, intentional design, not generic AI-generated looks. Confidence: 0.9
+- Premium polish matters; surface quality is a product feature, not a finishing step. Confidence: 0.85
+- Has a naming ritual: check App Store / domain collisions before locking a product name. Confidence: 0.8
+- Iterates with weekly/monthly metrics review and adjusts the product accordingly. Confidence: 0.75
+- Comfortable shipping fast (same-night MVPs) and iterating in public rather than waiting for perfection. Confidence: 0.7
+- Wants honest pushback and reality checks from the assistant, not just eager execution of unrealistic asks. Confidence: 0.85
+- Prefers the assistant to flag what's not buildable tonight and propose what *is* realistic, with tradeoffs spelled out. Confidence: 0.85
+- Likes structured choices (multi-select options for concept/deploy/MVP scope) before committing to a build path. Confidence: 0.8

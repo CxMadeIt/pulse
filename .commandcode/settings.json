@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(node --version 2>&1; npm --version 2>&1; pnpm --version 2>&1; bun --version 2>&1; which wrangler 2>&1; which gh 2>&1; git --version 2>&1)",
+      "Shell(git:*)",
+      "Shell(cat:*)",
+      "Shell(git config user.email \"noreply@commandcode.ai\" && git config user.name \"CommandCodeBot\" && mkdir -p pulse && cd pulse && cat > package.json << 'EOF' { \"name\": \"pulse\", \"version\": \"0.1.0\", \"private\": true, \"scripts\": { \"dev\": \"next dev -p 3000\", \"build\": \"next build\", \"start\": \"next start -p 3000\", \"lint\": \"next lint\", \"deploy\": \"next build && wrangler pages deploy ./out --project-name=pulse\" }, \"dependencies\": { \"next\": \"15.0.3\", \"react\": \"19.0.0-rc-66855b96-20241106\", \"react-dom\": \"19.0.0-rc-66855b96-20241106\", \"framer-motion\": \"^11.11.17\" }, \"devDependencies\": { \"@types/node\": \"^22.9.0\", \"@types/react\": \"^18.3.12\", \"@types/react-dom\": \"^18.3.1\", \"autoprefixer\": \"^10.4.20\", \"postcss\": \"^8.4.49\", \"tailwindcss\": \"^3.4.15\", \"typescript\": \"^5.6.3\", \"wrangler\": \"^3.85.0\" } } EOF echo \"package.json created\")",
+      "Shell(cd pulse && cat > package.json << 'EOF' { \"name\": \"pulse\", \"version\": \"0.1.0\", \"private\": true, \"scripts\": { \"dev\": \"next dev -p 3000\", \"build\": \"next build\", \"start\": \"next start -p 3000\", \"lint\": \"next lint\", \"deploy\": \"next build && wrangler pages deploy ./out --project-name=pulse\" }, \"dependencies\": { \"next\": \"14.2.18\", \"react\": \"^18.3.1\", \"react-dom\": \"^18.3.1\", \"framer-motion\": \"^11.11.17\" }, \"devDependencies\": { \"@types/node\": \"^22.9.0\", \"@types/react\": \"^18.3.12\", \"@types/react-dom\": \"^18.3.1\", \"autoprefixer\": \"^10.4.20\", \"postcss\": \"^8.4.49\", \"tailwindcss\": \"^3.4.15\", \"typescript\": \"^5.6.3\", \"wrangler\": \"^3.85.0\" } } EOF npm install --no-audit --no-fund --loglevel=error 2>&1 | tail -10)",
+      "Shell(rm:*)",
+      "Shell(npm:*)",
+      "Shell(cd pulse && ls -la jsconfig.json 2>&1; rm -rf .next node_modules/.cache && find . -name \"*.tsbuildinfo\" -delete 2>&1; cat tsconfig.json)",
+      "Shell(npx tsc --noEmit 2 >& 1)",
+      "Shell(./node_modules/.bin/tsc:*)",
+      "Shell(sleep:*)",
+      "Shell(curl -s -o /dev/null -w HTTP %{http_code}\\n http://localhost:3000/)",
+      "Shell(curl -s http://localhost:3000/)",
+      "Shell(grep:*)",
+      "Shell(lsof:*)",
+      "Shell(npx next dev -p 3030 > /tmp/pulse-dev.log 2 >& 1)",
+      "Shell(curl -s -o /dev/null -w HTTP %{http_code}\\n http://localhost:3030/)",
+      "Shell(curl -s http://localhost:3030/)",
+      "Shell(pkill -f \"next dev\" 2>&1; sleep 1; cd pulse && (NODE_ENV=development npx next dev -p 3030 > /tmp/pulse-dev.log 2>&1 &) && sleep 8 && curl -s -o /dev/null -w \"HTTP %{http_code}\\n\" http://localhost:3030/ && echo \"---\" && curl -s http://localhost:3030/ | grep -oE \"(PULSE|match the pulse|homeostasislabs)\" | sort -u)",
+      "Shell(NODE_ENV=production npx next build 2 >& 1)",
+      "Shell(ls:*)",
+      "Shell(cat > pulse/public/favicon.svg << 'EOF' <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"> <defs> <radialGradient id=\"g\" cx=\"50%\" cy=\"50%\" r=\"50%\"> <stop offset=\"0%\" stop-color=\"#ff7ab6\"/> <stop offset=\"50%\" stop-color=\"#a779ff\"/> <stop offset=\"100%\" stop-color=\"#5cc9ff\" stop-opacity=\"0\"/> </radialGradient> </defs> <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#070713\"/> <circle cx=\"16\" cy=\"16\" r=\"10\" fill=\"url(#g)\"/> <circle cx=\"16\" cy=\"16\" r=\"5\" fill=\"#ff5d6c\"/> </svg> EOF ls pulse/public/)",
+      "Shell(mkdir -p pulse/public && cat > pulse/public/favicon.svg << 'EOF' <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"> <defs> <radialGradient id=\"g\" cx=\"50%\" cy=\"50%\" r=\"50%\"> <stop offset=\"0%\" stop-color=\"#ff7ab6\"/> <stop offset=\"50%\" stop-color=\"#a779ff\"/> <stop offset=\"100%\" stop-color=\"#5cc9ff\" stop-opacity=\"0\"/> </radialGradient> </defs> <rect width=\"32\" height=\"32\" rx=\"8\" fill=\"#070713\"/> <circle cx=\"16\" cy=\"16\" r=\"10\" fill=\"url(#g)\"/> <circle cx=\"16\" cy=\"16\" r=\"5\" fill=\"#ff5d6c\"/> </svg> EOF ls pulse/public/)",
+      "Shell(pkill -f \"next dev\" 2>&1; sleep 1; echo \"killed\")",
+      "Shell(npx next build 2 >& 1)",
+      "Shell(rm pulse/app/api/checkout/route.ts && mkdir -p pulse/app/api/event && mv pulse/app/api/event/route.ts pulse/app/api/event/route.ts.bak 2>/dev/null; ls pulse/app/api/ 2>&1)",
+      "Shell(rm pulse/app/api/event/route.ts.bak && rmdir pulse/app/api/event 2>/dev/null; ls pulse/app/api/ 2>&1)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
